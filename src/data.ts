@@ -50,7 +50,7 @@ export const data = {
             { name: "Skymem", description: "Email finder tool.", link: "https://www.skymem.info" },
             { name: "Scribd VPDFS", description: "Free Scribd document download.", link: "https://scribd.vpdfs.com/" },
             { name: "Namechk", description: "Username checker.", link: "https://namechk.com/" },
-            { name: "Usersearch", description: "Username checker.", link: "https://usersearch.org" },
+            { name: "UserSearch", description: "Username, email and phone research combining public and premium data. Some username searches need no account; full access requires an account and premium data is paid.", link: "https://usersearch.com/" },
             { name: "Check Usernames", description: "Username checker.", link: "https://checkusernames.com/" },
             { name: "Instant Username", description: "Username checker.", link: "https://instantusername.com" },
             { name: "ZabaSearch", description: "Find American people's complete info.", link: "https://www.zabasearch.com/" },
